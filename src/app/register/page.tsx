@@ -39,7 +39,7 @@ export default function RegisterPage() {
     needsMeals: true,
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const needs: string[] = [];
     if (regForm.needsTransport) needs.push('Transport');
@@ -73,7 +73,7 @@ export default function RegisterPage() {
       aiSummary: aiSummaryText,
     });
 
-    setRegSuccessId(id);
+    setRegSuccessId(await id);
     setFormStep(4);
   };
 
